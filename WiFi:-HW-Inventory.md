@@ -16,16 +16,21 @@ WEP
 capable of 802.11b and/or 802.11g 
 Wireless MAC Authentication (10:20:30:40:50:60) 
 
-**blackbox**:
-2.4GHz 802.11n
-Cisco WRT120N
-Channel 0
+**blackbox**:  
+2.4GHz 802.11n  
+Cisco WRT120N  
+Channel 0  
 
-**breadbox**:
-2.4GHz 802.11n
-Netgear N-150
-Model WNR1000v2
+**breadbox**:  
+2.4GHz 802.11n  
+Netgear N-150  
+Model WNR1000v2  
 
-**qbox**:
-2.4GHz 802.11n
-TRENDnet TEW-655BR3G
+**qbox**:  
+2.4GHz 802.11n  
+Channel 4
+TRENDnet 150Mbps Mobile Wireless N Router  
+TEW-655BR3G 
+Channels 1-13
+Firmware: R1.09b3
+
