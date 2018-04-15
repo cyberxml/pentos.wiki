@@ -1,3 +1,11 @@
+Tp-Link TL-WN722N IEEE 802.11n (draft) USB  
+(careful, you want version 1)
+https://www.amazon.com/gp/product/9800359850/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1  
+
+TP-Link N150 Wireless 3G/4G Portable Router with Access Point/WISP/Router Modes (TL-MR3020)   
+https://www.amazon.com/gp/product/B00634PLTW/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1  
+
+
 **graybox**:  
 2.4GHz  802.11b  
 Actiontec M1000  
