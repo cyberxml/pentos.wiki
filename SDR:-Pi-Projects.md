@@ -12,6 +12,9 @@ TX Hats 20m
 https://tapr.org/kits_20M-wspr-pi.html  
 https://hackaday.com/2016/03/16/tiny-raspberry-pi-shield-for-high-quality-rf-signals/  
 
+WSPR on Pi  
+http://wsprnet.org/drupal/node/5353  
+
 More Filters  
 https://www.minicircuits.com/  
 
