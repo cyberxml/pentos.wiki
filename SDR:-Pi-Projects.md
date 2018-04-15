@@ -14,3 +14,7 @@ https://tapr.org/kits_20M-wspr-pi.html
 More Filters  
 https://www.minicircuits.com/  
 
+Raspberry Pi SDR with GNURadio  
+http://www.jacobzelek.com/2016/raspberry-pi-sdr/  
+
+
