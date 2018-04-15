@@ -10,7 +10,7 @@ Wireless MAC Authentication (10:20:30:40:50:60)
 2.4GHz 802.11b C2   
 Motorola 3347  
 192.168.131.4  
-WAP PSK  
+WPA PSK  
 Choose: Auto WAP or WPA2 | WPA Only | WPA2 Only  
 Firmware: QM02-8.8.4r10  
 capable of 802.11b and/or 802.11g   
