@@ -16,7 +16,7 @@ Firmware: QM02-8.8.4r10
 capable of 802.11b and/or 802.11g   
 capable of preset channel 1-11  
 
-**bentobox**:
+**bentobox**:  
 2.4GHz 802.11g  
 WEP  
 D-Link  
@@ -30,7 +30,7 @@ D-Link
 
 Visibility Status : Visible Invisible   
 
-**lunchbox**:
+**lunchbox**:  
 2.4GHz 802.11.g c10
 TRENDnet TEW-652BRP  
 WPA
