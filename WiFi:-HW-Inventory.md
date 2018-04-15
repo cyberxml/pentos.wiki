@@ -1,4 +1,4 @@
-**BlueBox**:  
+**bluebox**:  
 2.4GHz 802.11b Channel 2 
 Motorola 3347  
 192.168.131.4  
@@ -16,21 +16,52 @@ WEP
 capable of 802.11b and/or 802.11g  
 Wireless MAC Authentication (10:20:30:40:50:60)  
 
-**blackbox**:  
-2.4GHz 802.11n  
-Cisco WRT120N  
-Channel 0  
+**bentobox**:
+2.4GHz 802.11g  
+D-Link  
+802.11 mode:
+* B only
+* G Only
+* N Only
+* B/G
+* G/N
+* B/G/N
 
-**breadbox**:  
-2.4GHz 802.11n  
-Netgear N-150  
-Model WNR1000v2  
+Visibility Status : Visible Invisible   
+
+**lunchbox**:
+2.4GHz 802.11.g c10
+TRENDnet TEW-652BRP  
+WPA
+802.11 mode:
+* B only
+* G Only
+* N Only
+* B/G
+* G/N
+* B/G/N
+
+Channels 1-13  
 
 **qbox**:  
-2.4GHz 802.11n  
-Channel 4  
+2.4GHz 802.11n c 4
+WPA  
 TRENDnet 150Mbps Mobile Wireless N Router  
 TEW-655BR3G  
 Channels 1-13  
 Firmware: R1.09b3  
 
+
+**xbox**:  
+2.4GHz 802.11n  
+Netgear N-150  
+Model WNR1000v2  
+WPA2  (bruteforce)  
+previous:SSID 'bikinibtm'  
+
+
+
+**blackbox**:  
+2.4GHz 802.11n  
+Cisco WRT120N  
+Channel 0  
