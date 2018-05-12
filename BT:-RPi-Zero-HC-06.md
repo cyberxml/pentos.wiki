@@ -7,3 +7,6 @@ dwc_otg.lpm_enable=0 console=ttyAMA0,9600 console=tty1 root=PARTUUID=60c88af9-02
 
 pin out
 
+http://tinkersphere.com/1412-thickbox_default/bluetooth-module-hc-06-arduino-compatible.jpg
+
+![](http://tinkersphere.com/1412-thickbox_default/bluetooth-module-hc-06-arduino-compatible.jpg)
