@@ -4,6 +4,7 @@ dwc_otg.lpm_enable=0 console=ttyAMA0,9600 console=tty1 root=PARTUUID=60c88af9-02
 
 /boot/config.txt
 
+dtoverlay=pi3-miniuart-bt
 
 pin out
 
