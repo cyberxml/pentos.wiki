@@ -1,0 +1,9 @@
+/boot/cmdline.txt
+
+dwc_otg.lpm_enable=0 console=ttyAMA0,9600 console=tty1 root=PARTUUID=60c88af9-02 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait 
+
+/boot/config.txt
+
+
+pin out
+
