@@ -11,3 +11,8 @@ pin out
 http://tinkersphere.com/1412-thickbox_default/bluetooth-module-hc-06-arduino-compatible.jpg
 
 ![](http://tinkersphere.com/1412-thickbox_default/bluetooth-module-hc-06-arduino-compatible.jpg)
+
+Consider this project
+
+https://circuitdigest.com/microcontroller-projects/voice-controlled-home-automation-raspberry-pi
+
