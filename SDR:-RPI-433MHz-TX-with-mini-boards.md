@@ -1,4 +1,5 @@
 https://www.openkb.org/pi-zero-usb-ethernet-rndisethernet-gadget/
+
 yum -y install avahi-daemon avahi-tools avahi-ui-tools avahi-compat-libdns_sd nss-mdns 
 firewall-cmd --zone=public --add-port=5353/udp --permanent
 
