@@ -14,4 +14,8 @@ http://www.electrodragon.com/w/CC1101
 
 https://www.elecrow.com/wiki/index.php?title=433MHz_RF_Transceiver_CC1101_Module
 
+https://github.com/nahueldsanchez/pycc1101
+
+
+
 
