@@ -12,5 +12,6 @@ https://github.com/simonmonk/CC1101_arduino (imported into my arduino ide)
 
 http://www.electrodragon.com/w/CC1101
 
+https://www.elecrow.com/wiki/index.php?title=433MHz_RF_Transceiver_CC1101_Module
 
 
