@@ -1,2 +1,14 @@
+![](http://labalec.fr/erwan/wp-content/uploads/2013/09/spi.png)
 
-![](http://www.electrodragon.com/w/images/a/a7/Cc1101_2_bb.png)
+http://labalec.fr/erwan/?p=497
+
+
+![](http://labalec.fr/erwan/wp-content/uploads/2013/09/cc1101_2_bb.png)
+
+
+http://www.elechouse.com/elechouse/images/product/CC1101%20Wirless%20Data%20Transmittion%20Module/Code.rar (deprecated, see below)
+
+https://github.com/simonmonk/CC1101_arduino (imported into my arduino ide)
+
+
+
