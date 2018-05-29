@@ -10,5 +10,7 @@ http://www.elechouse.com/elechouse/images/product/CC1101%20Wirless%20Data%20Tran
 
 https://github.com/simonmonk/CC1101_arduino (imported into my arduino ide)
 
+http://www.electrodragon.com/w/CC1101
+
 
 
