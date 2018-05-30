@@ -18,6 +18,8 @@ https://www.elecrow.com/wiki/index.php?title=433MHz_RF_Transceiver_CC1101_Module
 
 https://github.com/nahueldsanchez/pycc1101
 
+AX.25 over CC1101 on RPi
+https://github.com/f4exb/picc1101
 
 
 
