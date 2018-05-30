@@ -1,3 +1,5 @@
+http://www.ti.com/lit/ds/symlink/cc1101.pdf
+
 ![](http://labalec.fr/erwan/wp-content/uploads/2013/09/spi.png)
 
 http://labalec.fr/erwan/?p=497
